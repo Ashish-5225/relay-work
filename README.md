@@ -18,4 +18,4 @@ Run `python3 -m http.server 8000` here and visit http://localhost:8000. No build
 
 [Original starter](https://github.com/automation-gif/frontend-assignment)
 
-AI use — ChatGPT Codex inspected both JSON files, proposed the hierarchy, wrote the implementation and README, and ran browser checks. The five-second goal is a design target, pending timed user testing.
+AI use — ChatGPT Codex inspected both JSON files, proposed the hierarchy, wrote the implementation and README, and checked rendering logic with a simulated DOM in Node. The five-second goal is a design target, pending timed user testing.

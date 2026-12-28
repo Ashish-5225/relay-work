@@ -62,3 +62,6 @@ main>form{margin:14px 0}
 select{padding:10px 6px}
 }
 @media(max-width:360px){svg{display:none}#mode{max-width:119px}}
+.dark .client_review{color:#cca6ff}
+:root:not(.dark) .client_review{color:#7841a9}
+@media(min-width:851px) and (max-width:1000px){#summary button{padding:12px;gap:6px}}
